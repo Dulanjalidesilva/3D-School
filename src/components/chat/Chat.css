@@ -1,0 +1,151 @@
+
+.chat-button {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  z-index: 1000;
+}
+
+.chat-box {
+  position: absolute;
+  top: 200px;
+  left: 250px;
+  width: 700px;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  z-index: 10;
+}
+
+.chat-header {
+  font-weight: bold;
+  font-size: 20px;
+  background-color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.chat-box.show {
+  display: flex;
+}
+
+#container {
+  width: 100%;
+  height: 100%;
+}
+
+.container-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.content {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-container form {
+  display: flex;
+  gap: 5px;
+}
+
+.input-container input[type="text"] {
+  width: 300px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  background-color: #a5d6a7;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-container button {
+  padding: 10px 15px;
+  border-radius: 15px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.input-container button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.user-message {
+  background-color: #e0f7fa;
+  padding: 8px 12px;
+  margin: 5px 0;
+  border-radius: 12px;
+  align-self: flex-end;
+}
+
+.teacher-response {
+  background-color: #f3e5f5;
+  padding: 8px 12px;
+  margin: 5px 0;
+  border-radius: 12px;
+  align-self: flex-start;
+}
+
+.teacher-hand {
+  margin-right: 5px;
+}
+
+.welcome-message {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background-color: #ddd;
+}
+
+.buttons .confirm,
+.buttons .cancel {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.buttons .confirm {
+  background-color: #28a745;
+  color: white;
+}
+
+.buttons .cancel {
+  background-color: #dc3545;
+  color: white;
+}
+
+.send-icon {
+  margin-right: 5px;
+}
